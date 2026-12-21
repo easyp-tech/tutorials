@@ -1,0 +1,10 @@
+version: v1
+plugins:
+  - name: go
+    out: gen
+    opts:
+      paths: source_relative
+  - name: go-grpc
+    out: gen
+    opts:
+      paths: source_relative
