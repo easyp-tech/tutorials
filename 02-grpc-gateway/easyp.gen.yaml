@@ -1,0 +1,15 @@
+version: v1
+plugins:
+  - name: go
+    out: gen
+    opts:
+      paths: source_relative
+  - name: go-grpc
+    out: gen
+    opts:
+      paths: source_relative
+  - name: grpc-gateway
+    out: gen
+    opts:
+      paths: source_relative
+      grpc_api_configuration: api.yaml
